@@ -67,4 +67,4 @@ lead-qualification-bot/
 
 ---
 
-**Dibuat oleh:** [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog) · Founder @AVA.Group
+**Dibuat oleh:** [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
