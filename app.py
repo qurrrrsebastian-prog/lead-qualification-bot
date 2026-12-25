@@ -131,7 +131,7 @@ EMAIL_DRAFT: [3 sentences in Indonesian]"""
 llm = get_llm()
 render_header(
     "🎯 Lead Qualification Bot",
-    "AI-scored B2B sales pipeline for PT RKARI · v2.0 Amber Sales",
+    "AI-scored B2B sales pipeline with sample leads · v2.0 Amber Sales",
 )
 if llm is None:
     st.info("ℹ️ GROQ_API_KEY not set — running in **heuristic demo mode**. "
