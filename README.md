@@ -1,70 +1,33 @@
-# Project #14 — AI Lead Qualification Bot
+# Lead Qualification Bot
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=flat&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=flat" />
-</p>
+Sorts sales leads into HOT, WARM or COLD, explains the reason and drafts a follow-up email.
 
-> AI scoring lead B2B otomatis: HOT / WARM / COLD. Input data lead, dapatkan score + draft email follow-up profesional.
+A learning project from June 2026, built with AI assistance.
 
----
+## What it does
 
-## Demo Langsung
+- Board view by status, and batch scoring for new leads.
+- Charts, email templates and CSV export.
+- Without an API key it uses a simple rule-based score instead.
 
-[![Deploy to Streamlit Cloud](https://img.shields.io/badge/Deploy-Streamlit%20Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=qurrrrsebastian-prog/lead-qualification-bot)
+## Good to know
 
-**Tech Stack:** `LangChain` · `Google Gemini API` · `Pandas` · `Streamlit`
+The leads come from a data generator. They are not real customers.
 
----
+## Run it
 
-## Fitur
-
-| Fitur | Status |
-|-------|--------|
-| Lead scoring (HOT/WARM/COLD) | ✅ |
-| Auto-generate follow-up email | ✅ |
-| CSV upload batch processing | ✅ |
-| Download hasil CSV | ✅ |
-| Kriteria scoring customizable | ✅ |
-| Tema gelap AVA purple | ✅ |
-
----
-
-## Cara Menjalankan
+The AI features need a free [Groq](https://console.groq.com) API key in `GROQ_API_KEY`.
 
 ```bash
 git clone https://github.com/qurrrrsebastian-prog/lead-qualification-bot.git
 cd lead-qualification-bot
 pip install -r requirements.txt
-$env:GEMINI_API_KEY="your_api_key_here"
+export GROQ_API_KEY="your_key"   # PowerShell: $env:GROQ_API_KEY="your_key"
 streamlit run app.py
 ```
 
-## Deploy ke Streamlit Cloud (GRATIS)
+## Built with
 
-1. [share.streamlit.io](https://share.streamlit.io) → Login GitHub
-2. **New app** → Pilih repo ini
-3. Tambahkan secret: `GEMINI_API_KEY`
-4. **Deploy**
+Python, Streamlit, Groq (Llama 3.3 70B), LangChain, SQLite, Plotly
 
----
-
-## Struktur Project
-
-```
-lead-qualification-bot/
-├── app.py              # Main Streamlit app
-├── requirements.txt    # Dependencies
-├── data/               # Sample lead data
-├── .streamlit/
-│   └── config.toml    # AVA purple branding
-├── .gitignore
-└── LICENSE            # MIT License
-```
-
----
-
-**Dibuat oleh:** [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
+MIT License · [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
